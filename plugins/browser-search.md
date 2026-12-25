@@ -12,7 +12,7 @@
 - [dsh-browser](https://github.com/ben7am1n/dsh-browser) — Playwright 驱动的浏览器自动化 ⭐7 · `dsh plugin add dsh-browser`
 - [DSH-Chrome-devtools](https://github.com/yuzi-ska/DSH-Chrome-devtools) — 基于 Chrome DevTools MCP 的真实 Chrome 控制 ⭐9 · `dsh plugin add dsh-chrome-devtools`
 - [dsh-playwright-cli](https://github.com/mitao-su/dsh-playwright-cli) — 包装 Playwright CLI：装浏览器、跑测试、从 agent 循环打开 HTML 报告 ⭐2 · `dsh plugin add dsh-playwright-cli`
-- [deepseek-pp](https://github.com/zhu1090093659/deepseek-pp) — 浏览器扩展 AI Agent 工作区，内置 MCP 与记忆（已归档，保留观察） ⭐1818
+- [deepseek-pp](https://github.com/zhu1090093659/deepseek-pp) — 浏览器扩展 AI Agent 工作区，内置 MCP 与记忆（已归档，保留观察） ⭐1817
 
 ## 搜索 / 抓取
 
@@ -20,16 +20,16 @@
 - [dsh-web-search-tavily](https://github.com/crayonlu/dsh-web-search-tavily) — Tavily 搜索提供方（免 DeepSeek key） ⭐3
 - [dsh-tavily-search](https://github.com/zhouzhencheng07/dsh-tavily-search) — 免 key Tavily 搜索工具 ⭐5 · `dsh plugin add dsh-tavily-search`
 - [dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) — 增强持久搜索（多引擎 + SQLite/LRU 缓存 + Playwright 渲染） ⭐97 · `dsh plugin add dsh-web-search-pro`
-- [modsearch](https://github.com/liustack/modsearch) — CLI 搜索工具：把搜索查询转结构化 web 证据 JSON ⭐1122 · `dsh plugin add @liustack/modsearch`
+- [modsearch](https://github.com/liustack/modsearch) — CLI 搜索工具：把搜索查询转结构化 web 证据 JSON ⭐1121 · `dsh plugin add @liustack/modsearch`
 - [argo](https://github.com/taxueseek/argo) — 为 agent 打造的多语言搜索工具（中文/英文/学术/代码/购物/金融/新闻/百科） ⭐298 · `dsh plugin add github:taxueseek/argo`
 
 ## 社区投稿 / Community additions (2026-12)
 
 - [dsh-web-search-anysearch](https://github.com/sheen945/dsh-web-search-anysearch) — AnySearch 搜索提供方与设置切换卡片。
 - [dsh-bug-gps](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps) — 录制浏览器问题、固定预期并复核修复。 ⭐1 · `dsh plugin --profile web add dsh-bug-gps@1.0.0`
-- [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) — DSH 的 ego lite 浏览器集成。 浏览器控制涉及已登录页面，请核查权限。 ⭐5
+- [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) — DSH 的 ego lite 浏览器集成。 浏览器控制涉及已登录页面，请核查权限。 ⭐6
 - [dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) — 接入千问网页搜索。
-- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) — Agent 使用 Google Trends 趋势查询。 ⭐905 · `dsh plugin --profile web add google-trends-for-agent`
+- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) — Agent 使用 Google Trends 趋势查询。 ⭐919 · `dsh plugin --profile web add google-trends-for-agent`
 - [deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) — 浏览器扩展与本地 companion，连接 DSH 到经用户授权的标签页。 浏览器操作涉及已登录标签页，请核查权限。
 
 <!-- nav:start -->
